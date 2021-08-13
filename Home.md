@@ -82,3 +82,5 @@ You show and hide a Display Ad like this:
 
 ## Verify the SDK implementation
 To verify your SDK implementation; make sure to completely view an advertisement, while viewing your game through an iframe launched from the Upload tab of the GameDistribution developer portal page for you game.
+
+Yoıu can find a test game and code sample [here](https://github.com/GameDistribution/gd-cocos).
