@@ -52,7 +52,7 @@ Once you have the functions set up you can start showing ads. The GameDistributi
 
 
 ### Showing a Rewarded ad
-Use [Rewarded Ads](https://static.gamedistribution.com/rewarded-ads-are-here/) to give the user premium content, extra lives, in-game currency, and so on. You show a Rewarded Ad like this:
+Use [Rewarded Ads](https://github.com/GameDistribution/GD-HTML5/wiki/Rewarded-Ads) to give the user premium content, extra lives, in-game currency, and so on. You show a Rewarded Ad like this:
 
 ![call rewarded Ad](https://static.gamedistribution.com/wiki/cocos/rewarded.png)
 
